@@ -4,7 +4,7 @@
 
 <img src="https://github.com/laplace-daemon14.png" width="130" alt="Laplace's GitHub avatar">
 
-### Cybersecurity · Linux Systems · Open Source
+### Cybersecurity · Linux Systems · Open Source · LowLVL
 
 *Problem:Coding,Souliton:Coding.*
 
@@ -19,14 +19,36 @@
 
 ## ABOUT ME
 
-I'm **Laplace**, a developer interested in cybersecurity, Linux systems, and open-source software.
+I'm just **Laplace** my work is cybersec.
 
-I enjoy understanding how systems work, experimenting with technical ideas, and building tools and environments of my own.
+If its necessary i do it.
 
-- 🛡️ **Cybersecurity:** Security research, web security, and hands-on labs.
-- 🐧 **Linux:** System customization, administration, and distribution development.
-- ⚙️ **Development:** Building practical tools and exploring different technologies.
-- 🧪 **Open Source:** Learning, experimenting, and building in public.
+-  **Cybersecurity:** Security research, web security, and hands-on labs, lowlvl reverse engine and i love exploit dev..
+-  **Linux:** System customization, administration, and distribution development.
+-  **Development:** Building practical tools and exploring different technologies, yeah i make tools many times.
+
+## Hardware
+I also love working with physical hardware. That's why I use Arduino, ESP32, ESP8266, Raspberry Pi Zero 2 W and Raspberry Pi Pico W.
+
+I'm also building a cyberdeck, but I'm not showing it yet because it's not ready. Raspberry Pi Linux feels too bloated for what I want, so I'm working on something of my own. :)
+
+## Cybersecurity & Linux
+I'm also learning Rust and C.
+
+Cybersecurity is my field, and I really love low-level stuff. Yeah, it's kind of an obsession.
+
+I also love Arch Linux. For me, Linux and cybersecurity just go together. That's a big part of why I created ALCOR GNU/Linux.
+
+I made my own Linux distribution called ALCOR GNU/Linux.
+
+Why did I create it? Honestly, I don't really like using BlackArch Linux. That's not me saying it's a bad project. It's just not what I want for my own system.
+
+To be clear, I solve CTF challenges and work on bug bounties. But adding the BlackArch repo to my system feels like dependency hell. That's why I started building Alcor.
+
+I also love playing games, and I use my own system, ALCOR GNU/Linux.
+
+##Low-Level
+I work with both hardware and software, and I'm into cybersecurity. But I also really love low-level stuff. I don't know why, I just enjoy digging into system fundamentals and learning how everything works.
 
 ## FEATURED PROJECT
 
@@ -40,16 +62,6 @@ I enjoy understanding how systems work, experimenting with technical ideas, and 
 </div>
 
 
-Alcor GNU/Linux is an independent, lightweight, Arch-based operating system designed for developers, security enthusiasts, and penetration testers.
-
-The project focuses on a clean host system, isolated security tooling, configurable deployment profiles, and a distinct Linux environment.
-
-**Core ideas**
-
-- **Focused host:** Keep the base system lightweight and organized.
-- **Isolated tooling:** Use the Algol Distrobox environment for specialist packages.
-- **Profile-driven deployment:** Choose an environment that fits your workflow.
-- **Operator control:** Make system configuration and deployment choices explicit.
 
 <div align="center">
 
@@ -72,19 +84,6 @@ The project focuses on a clean host system, isolated security tooling, configura
 
 </div>
 
-## INTERESTS
-
-- Cybersecurity and web application security
-- Linux internals and operating system development
-- Capture the Flag (CTF) challenges and practical labs
-- Automation, scripting, and developer tooling
-- Open-source software and independent projects
-
-## CURRENT FOCUS
-
-My focus is on developing **Alcor GNU/Linux**, improving my practical cybersecurity skills, and continuing to learn through hands-on projects.
-
-I value understanding the underlying mechanisms, experimenting carefully, and building things that are useful beyond a single experiment.
 
 ## FIND ME
 
